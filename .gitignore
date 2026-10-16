@@ -1,2 +1,6 @@
 *.out
 *.csv
+/esqueleto-semana3
+/build
+/obj
+/material
